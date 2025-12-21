@@ -23,11 +23,6 @@
 
   <br />
 
-  <img src="Demo performed/Screenshot (4).png" alt="Mood Detector Demo" width="700" style="border-radius: 10px; box-shadow: 0px 4px 10px rgba(0,0,0,0.2);">
-
-  <br />
-  <br />
-
 </div>
 
 ---
