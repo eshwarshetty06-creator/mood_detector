@@ -3,7 +3,7 @@ import cv2
 from deepface import DeepFace
 
 # ---- PAGE CONFIG ----
-st.set_page_config(page_title="Mood Detection App 😊", page_icon="🙂", layout="centered")
+st.set_page_config(page_title="Mood Detection App ", page_icon="🙂", layout="centered")
 
 # ---- LIGHT CLEAN CSS ----
 st.markdown("""
@@ -64,7 +64,7 @@ st.markdown("""
 """, unsafe_allow_html=True)
 
 # ---- PAGE HEADER ----
-st.markdown("<div class='title'>🙂 Mood Detection App</div>", unsafe_allow_html=True)
+st.markdown("<div class='title'>Mood Detection App</div>", unsafe_allow_html=True)
 st.markdown("<div class='subtitle'>Analyze your emotion instantly using your webcam</div>", unsafe_allow_html=True)
 
 # ---- FUNCTION TO GET MOOD MESSAGE ----
